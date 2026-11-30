@@ -20,7 +20,7 @@ export default function Navbar() {
           <nav className="hidden lg:flex items-center gap-8">
             <Link href="/" className="text-sm font-semibold text-blue-600 transition-colors">Home</Link>
             <Link href="/#how-it-works" className="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">How It Works</Link>
-            <Link href="/threat-intelligence" className="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Threat Intelligence</Link>
+            <Link href="/dashboard/threat-intelligence" className="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Threat Intelligence</Link>
             <Link href="/#security-guides" className="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Security Guides</Link>
             <Link href="/login" className="text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">Login</Link>
           </nav>

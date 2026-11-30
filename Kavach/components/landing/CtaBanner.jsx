@@ -41,14 +41,14 @@ export default function CtaBanner() {
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row items-center gap-3 pt-2 w-full justify-center">
               <Link
-                href="/signup"
+                href="/dashboard/scan-center"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-white text-[#101B35] text-sm font-semibold hover:bg-slate-100 transition-colors shadow-md"
               >
                 <Search className="w-4 h-4 text-blue-600" />
                 Start Free Scan
               </Link>
               <Link
-                href="/threat-intelligence"
+                href="/dashboard/threat-intelligence"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#101B35]/60 border border-white/20 text-white text-sm font-semibold hover:bg-[#101B35] transition-colors"
               >
                 <Database className="w-4 h-4" />
