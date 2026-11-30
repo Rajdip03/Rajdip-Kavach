@@ -31,7 +31,8 @@ const guides = [
 
 export default function SecurityGuides() {
   return (
-    <section className="w-full py-16 bg-[#F8FAFC]">
+    /* 1. Added id="security-guides" and scroll-mt-20 for your fixed h-20 navbar */
+    <section id="security-guides" className="scroll-mt-20 w-full py-16 bg-[#F8FAFC]">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 flex flex-col gap-12">
 
         {/* Header */}
@@ -44,7 +45,12 @@ export default function SecurityGuides() {
         {/* Guide Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {guides.map((guide, idx) => (
-            <div key={idx} className="group flex flex-col rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-md overflow-hidden transition-all">
+            /* 2. Wrapped the whole card in <Link> so clicking anywhere on the card redirects to the dashboard */
+            <Link
+              key={idx}
+              href={`/dashboard/security-guides`}
+              className="group flex flex-col rounded-xl bg-white border border-slate-200 shadow-sm hover:shadow-md overflow-hidden transition-all"
+            >
               {/* Image */}
               <div className="relative w-full h-44 bg-slate-100 overflow-hidden">
                 <img
@@ -64,14 +70,11 @@ export default function SecurityGuides() {
                   {guide.title}
                 </h3>
                 <p className="text-sm text-slate-500 flex-1 leading-relaxed">{guide.excerpt}</p>
-                <Link
-                  href={`/security-guides/${guide.slug}`}
-                  className="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-700 pt-2"
-                >
+                <span className="inline-flex items-center gap-1 text-sm font-semibold text-blue-600 group-hover:text-blue-700 pt-2">
                   Read Guide <ArrowRight className="w-4 h-4" />
-                </Link>
+                </span>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
 

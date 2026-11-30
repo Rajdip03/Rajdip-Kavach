@@ -30,7 +30,7 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section className="w-full py-16 bg-[#F8FAFC]">
+    <section id="how-it-works" className="w-full py-16 bg-[#F8FAFC]">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 flex flex-col gap-12">
 
         {/* Header */}
