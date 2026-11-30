@@ -1,7 +1,24 @@
+'use client';
 import React from 'react';
 import { Shield, Link as LinkIcon, AlertTriangle, ChevronRight, Globe, MessageSquare, Clock, Fingerprint } from 'lucide-react';
+import {useRouter} from 'next/navigation';
 
 export default function HeroSection() {
+  const router = useRouter();
+  const handleScanRedirect = (mode) => {
+    // Replace this with your actual auth check (e.g., AuthContext, NextAuth useSession, or cookie/token)
+    const isLoggedIn = Boolean(
+      typeof window !== 'undefined' && localStorage.getItem('token')
+    );
+
+    const destination = `/dashboard/scan-center?mode=${mode}`;
+
+    if (isLoggedIn) {
+      router.push(destination);
+    } else {
+      router.push(`/login?callbackUrl=${encodeURIComponent(destination)}`);
+    }
+  };
   return (
     <section className="w-full pt-20 pb-4 overflow-hidden bg-[#F8FAFC]">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 py-4">
@@ -47,16 +64,22 @@ export default function HeroSection() {
               {/* Scan Mode Chips */}
               <div className="flex flex-wrap items-center gap-2 pt-1">
                 <span className="text-xs text-slate-400">Quick scan modes:</span>
-                <label className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 hover:bg-slate-200 transition-colors text-xs font-semibold text-slate-700 cursor-pointer">
-                  <input type="radio" name="scanMode" value="message" className="sr-only" defaultChecked />
+                <button
+                  type="button"
+                  onClick={() => handleScanRedirect('message')}
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 hover:bg-slate-200 transition-colors text-xs font-semibold text-slate-700 cursor-pointer"
+                >
                   <MessageSquare className="w-3.5 h-3.5 text-blue-600" />
                   <span>Message Scanner</span>
-                </label>
-                <label className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 hover:bg-slate-200 transition-colors text-xs font-semibold text-slate-700 cursor-pointer">
-                  <input type="radio" name="scanMode" value="website" className="sr-only" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleScanRedirect('website')}
+                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 hover:bg-slate-200 transition-colors text-xs font-semibold text-slate-700 cursor-pointer"
+                >
                   <Globe className="w-3.5 h-3.5 text-blue-600" />
                   <span>Website Checker</span>
-                </label>
+                </button>
               </div>
 
               {/* Privacy Note */}
