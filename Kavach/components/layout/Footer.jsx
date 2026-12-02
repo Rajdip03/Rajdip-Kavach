@@ -39,7 +39,6 @@ export default function Footer() {
           <div className="md:col-span-4 flex flex-col gap-3">
             <span className="text-xs font-semibold text-slate-900 uppercase tracking-wider">Legal &amp; Privacy</span>
             <Link href="/privacy-policy" className="text-sm text-slate-500 hover:text-slate-900 transition-colors">Privacy Policy</Link>
-            <Link href="/terms-of-service" className="text-sm text-slate-500 hover:text-slate-900 transition-colors">Terms of Service</Link>
           </div>
 
         </div>
