@@ -9,9 +9,6 @@ import FaqAccordionSection from './FaqAccordionSection';
 import AssistanceBanner from './AssistanceBanner';
 import { HELP_TOPICS, HELP_FAQS } from './helpCenterData';
 
-/**
- * HelpCenterPage – interactive Help Center / Support Knowledgebase inside HomeLayout.
- */
 export default function HelpCenterPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTopicId, setSelectedTopicId] = useState(null);

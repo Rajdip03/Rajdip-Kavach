@@ -1,7 +1,3 @@
-/**
- * Knowledgebase topics and FAQs for the Help Center page.
- */
-
 export const HELP_TOPICS = [
   {
     id: 'getting-started',

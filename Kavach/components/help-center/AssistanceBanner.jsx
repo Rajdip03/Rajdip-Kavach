@@ -11,9 +11,6 @@ import {
   PhoneCall,
 } from 'lucide-react';
 
-/**
- * Still Need Assistance Banner with interactive Safety Desk Chat and Support Ticket modals.
- */
 export default function AssistanceBanner() {
   const [activeModal, setActiveModal] = useState(null); // 'chat' | 'ticket' | null
   const [ticketEmail, setTicketEmail] = useState('');
