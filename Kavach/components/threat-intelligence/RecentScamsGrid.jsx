@@ -72,7 +72,7 @@ export default function RecentScamsGrid({ scams, activeScope }) {
             Recently Reported Scams
           </h2>
           <p className="text-xs text-slate-500">
-            Active threat campaigns isolated by Kawach sandboxes and crowdsourced telemetry.
+            Active threat campaigns isolated by Kavach sandboxes and crowdsourced telemetry.
           </p>
         </div>
         <span className="text-xs font-medium text-slate-500 bg-white border border-slate-200/80 px-3 py-1 rounded-full self-start sm:self-center">

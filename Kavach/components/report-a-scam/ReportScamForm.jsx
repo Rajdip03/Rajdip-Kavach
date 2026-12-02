@@ -387,7 +387,7 @@ export default function ReportScamForm({ onSubmitReport, formRef }) {
             How your report is processed &amp; protected
           </span>
           <p className="text-[11px] text-slate-500 leading-relaxed">
-            Reports are sanitized to redact personal identifiers before being added to Kawach&apos;s threat intelligence registry. We never sell, share, or publish your personal details.
+            Reports are sanitized to redact personal identifiers before being added to Kavach&apos;s threat intelligence registry. We never sell, share, or publish your personal details.
           </p>
         </div>
       </div>

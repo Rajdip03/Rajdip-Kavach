@@ -22,7 +22,7 @@ export const FEATURED_GUIDE = {
   title: 'How to Spot Phishing Links & Lookalike Domains Before Clicking',
   description:
     'Deceptive links are the #1 entry point for identity theft and banking fraud. Learn how scammers disguise web addresses and the 3-second check to always stay safe.',
-  trustNote: 'Verified by Kawach Trust & Safety Team  •  100% Plain English',
+  trustNote: 'Verified by Kavach Trust & Safety Team  •  100% Plain English',
   targetArticleId: 'identify-phishing-links',
 };
 
@@ -42,7 +42,7 @@ export const CORE_PLAYBOOKS = [
       badge: 'Phishing Defense',
       publishedAt: 'Published Oct 24, 2024',
       readTime: '4 min read',
-      author: 'By Kawach Research Desk',
+      author: 'By Kavach Research Desk',
       title: 'Deep Dive: How Lookalike Domains & Punycode Links Trick the Eye',
       assurance:
         'Written to inform, not alarm. Checking a link before signing in takes less than 3 seconds.',
@@ -99,9 +99,9 @@ export const CORE_PLAYBOOKS = [
         },
         {
           id: 'ph-3',
-          title: 'Test with Kawach URL Scanner',
+          title: 'Test with Kavach URL Scanner',
           detail:
-            'Paste suspicious links into Kawach Scan Center to inspect WHOIS age and redirect hops without opening them.',
+            'Paste suspicious links into Kavach Scan Center to inspect WHOIS age and redirect hops without opening them.',
         },
         {
           id: 'ph-4',
@@ -127,7 +127,7 @@ export const CORE_PLAYBOOKS = [
       badge: 'Employment Defense',
       publishedAt: 'Published Oct 22, 2024',
       readTime: '6 min read',
-      author: 'By Kawach Research Desk',
+      author: 'By Kavach Research Desk',
       title: 'Deep Dive: How Deceptive Job Offers Steal Your Money (Not Just Your Resume)',
       assurance:
         'Written to inform, not alarm. Every tactic outlined below is avoidable with a 1-minute sanity check.',
@@ -212,7 +212,7 @@ export const CORE_PLAYBOOKS = [
       badge: 'E-Commerce Defense',
       publishedAt: 'Published Oct 19, 2024',
       readTime: '4 min read',
-      author: 'By Kawach Research Desk',
+      author: 'By Kavach Research Desk',
       title: 'Deep Dive: Spotting Cloned Clearance Storefronts & Payment Traps',
       assurance:
         'Written to inform, not alarm. A 30-second storefront check prevents unauthorized card charges.',
@@ -258,7 +258,7 @@ export const CORE_PLAYBOOKS = [
           id: 'shop-1',
           title: 'Check domain age first:',
           detail:
-            'Run unfamiliar storefront URLs through Kawach Website Checker to verify registration longevity.',
+            'Run unfamiliar storefront URLs through Kavach Website Checker to verify registration longevity.',
           defaultChecked: true,
         },
         {
@@ -297,7 +297,7 @@ export const CORE_PLAYBOOKS = [
       badge: 'Payment Safety',
       publishedAt: 'Published Oct 17, 2024',
       readTime: '5 min read',
-      author: 'By Kawach Research Desk',
+      author: 'By Kavach Research Desk',
       title: 'Deep Dive: QR Code Collect Requests & Fake Payment Receipts',
       assurance:
         'Written to inform, not alarm. Knowing one golden rule stops almost all peer-to-peer payment scams.',
@@ -382,7 +382,7 @@ export const CORE_PLAYBOOKS = [
       badge: 'Identity Defense',
       publishedAt: 'Published Oct 14, 2024',
       readTime: '4 min read',
-      author: 'By Kawach Research Desk',
+      author: 'By Kavach Research Desk',
       title: 'Deep Dive: High-Leverage Habits That Stop Account Takeovers',
       assurance:
         'Written to inform, not alarm. Small defaults protect 95% of your digital footprint automatically.',
@@ -467,7 +467,7 @@ export const CORE_PLAYBOOKS = [
       badge: 'Incident Triage',
       publishedAt: 'Published Oct 23, 2024',
       readTime: '5 min read',
-      author: 'By Kawach Incident Response',
+      author: 'By Kavach Incident Response',
       title: 'Emergency Playbook: Your Calm First-Hour Containment Checklist',
       assurance:
         'Take a deep breath. Acting calmly in the first 30 minutes dramatically improves financial recovery.',
@@ -532,7 +532,7 @@ export const CORE_PLAYBOOKS = [
           id: 'em-4',
           title: 'File an official cyber report:',
           detail:
-            'Save screenshots, URLs, and transaction reference IDs, call helpline 1930, and log the threat in Kawach Report a Scam.',
+            'Save screenshots, URLs, and transaction reference IDs, call helpline 1930, and log the threat in Kavach Report a Scam.',
         },
       ],
     },

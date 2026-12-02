@@ -10,7 +10,7 @@ const TEAM_MEMBERS = [
     role: 'Founder & Lead Security Architect',
     group: 'leadership',
     badge: 'Core Leadership',
-    bio: 'Architect of Kawach’s Calm Sentinel sandbox and multi-signal URL scoring engine, focused on making enterprise-grade phishing detection effortless for families.',
+    bio: 'Architect of Kavach’s Calm Sentinel sandbox and multi-signal URL scoring engine, focused on making enterprise-grade phishing detection effortless for families.',
     expertise: ['Threat Telemetry', 'Zero-Knowledge Sandboxing'],
     avatarBg: 'bg-[#101B35] text-white',
   },
@@ -50,7 +50,7 @@ const TEAM_MEMBERS = [
     role: 'Applied Privacy & Cryptography Advisor',
     group: 'advisory',
     badge: 'Advisory Council',
-    bio: 'Guides Kawach’s ephemeral memory execution architecture and PII-redaction pipelines so community reporting never exposes personal user attributes.',
+    bio: 'Guides Kavach ephemeral memory execution architecture and PII-redaction pipelines so community reporting never exposes personal user attributes.',
     expertise: ['Privacy Engineering', 'PII Redaction'],
     avatarBg: 'bg-[#0F172A] text-white',
   },
@@ -93,7 +93,7 @@ export default function LeadershipTeamSection() {
               Leadership &amp; Advisory Team
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#101B35] tracking-tight">
-              Experienced Defenders Behind Kawach
+              Experienced Defenders Behind Kavach
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
               Combining deep threat intelligence expertise with plainspoken consumer advocacy.

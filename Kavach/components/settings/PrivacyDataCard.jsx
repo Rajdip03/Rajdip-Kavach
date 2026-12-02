@@ -110,7 +110,7 @@ export default function PrivacyDataCard({ onSaveSuccess }) {
               Anonymous Threat Sharing
             </span>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Contribute sanitized, de-identified scan indicators to Kawach&apos;s community defense registry to protect other members without exposing private data.
+              Contribute sanitized, de-identified scan indicators to Kavach&apos;s community defense registry to protect other members without exposing private data.
             </p>
           </div>
           <PrivacyToggle
@@ -137,7 +137,7 @@ export default function PrivacyDataCard({ onSaveSuccess }) {
             Zero Credential Logging Guarantee
           </span>
           <p className="text-xs text-slate-500 leading-relaxed">
-            Kawach scans execute within sandboxed memory clusters. We never store submitted form passwords, OTP values, or private conversation fragments.
+            Kavach scans execute within sandboxed memory clusters. We never store submitted form passwords, OTP values, or private conversation fragments.
           </p>
         </div>
       </div>

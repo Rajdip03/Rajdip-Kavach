@@ -10,7 +10,7 @@ export default function ReportScamFooter() {
       <div className="inline-flex items-center gap-2">
         <ShieldCheck size={14} className="text-[#0051D5] flex-shrink-0" />
         <span>
-          256-bit encrypted audit storage • Zero session logging • Kawach Personal Defense
+          256-bit encrypted audit storage • Zero session logging • Kavach Personal Defense
         </span>
       </div>
 

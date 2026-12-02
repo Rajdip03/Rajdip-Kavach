@@ -188,7 +188,7 @@ export default function InDepthGuideReader({ guide, readerRef }) {
               Real-World Message Example
             </h4>
             <p className="text-xs text-slate-500 mt-0.5">
-              This message was submitted by a Kawach community member and flagged by our analysis engine:
+              This message was submitted by a Kavach community member and flagged by our analysis engine:
             </p>
           </div>
 

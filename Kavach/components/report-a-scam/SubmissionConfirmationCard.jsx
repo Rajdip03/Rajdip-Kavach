@@ -15,7 +15,7 @@ const NEXT_STEPS = [
     step: 2,
     title: 'Community Shield Updates',
     description:
-      'If malicious payloads or deceptive mimicry are verified, anti-phishing hashes are synced across all Kawach active shields.',
+      'If malicious payloads or deceptive mimicry are verified, anti-phishing hashes are synced across all Kavach active shields.',
   },
   {
     step: 3,

@@ -45,7 +45,7 @@ export default function SandboxTelemetryCard() {
         </div>
 
         <p className="text-[11px] text-slate-500 leading-relaxed">
-          Kawach automated crawlers utilize randomized user-agent profiles to bypass evasion techniques.
+          Kavach automated crawlers utilize randomized user-agent profiles to bypass evasion techniques.
         </p>
       </div>
 

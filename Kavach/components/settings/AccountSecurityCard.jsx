@@ -19,7 +19,7 @@ const INITIAL_SESSIONS = [
   },
   {
     id: 'iphone-ios',
-    device: 'iPhone 15 Pro (Kawach iOS App)',
+    device: 'iPhone 15 Pro (Kavach iOS App)',
     meta: 'Mumbai, India • Last active 42m ago',
     current: false,
     icon: Smartphone,
@@ -147,7 +147,7 @@ export default function AccountSecurityCard({ onSaveSuccess }) {
               Active Telemetry Sessions
             </h3>
             <p className="text-[11px] text-slate-400">
-              Devices currently authenticated to your Kawach personal defense mesh.
+              Devices currently authenticated to your Kavach personal defense mesh.
             </p>
           </div>
 

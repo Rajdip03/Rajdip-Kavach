@@ -25,7 +25,7 @@ const NOTIFICATION_CHANNELS = [
     key: 'marketingTips',
     title: 'Marketing & Product Tips',
     description:
-      'Occasional updates regarding new Kawach platform capabilities, feature releases, and research tools.',
+      'Occasional updates regarding new Kavach platform capabilities, feature releases, and research tools.',
   },
 ];
 

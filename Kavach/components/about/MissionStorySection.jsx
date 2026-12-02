@@ -7,7 +7,7 @@ const STORY_HIGHLIGHTS = [
 ];
 
 /**
- * Editorial mission & story block explaining why Kawach exists.
+ * Editorial mission & story block explaining why Kavach exists.
  */
 export default function MissionStorySection() {
   return (
@@ -17,7 +17,7 @@ export default function MissionStorySection() {
           {/* Left Narrative */}
           <div className="lg:col-span-7 flex flex-col gap-4">
             <span className="text-xs font-semibold uppercase tracking-widest text-[#0051D5]">
-              Why We Built Kawach
+              Why We Built Kavach
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#101B35] tracking-tight leading-snug">
               Cybersecurity shouldn&apos;t require an engineering degree or induce panic.
@@ -26,7 +26,7 @@ export default function MissionStorySection() {
               Modern fraud rarely looks like movie-style hacking. It arrives as a convincing bank KYC text, a fake parcel redelivery fee, or a too-good-to-be-true remote job offer sent to someone you care about.
             </p>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Traditional security tools were built for corporate IT teams—filled with cryptic threat codes and intimidating red screens. We built Kawach with a different philosophy: give every household a calm, trustworthy companion that checks suspicious links and messages in seconds and explains what to do in plain language.
+              Traditional security tools were built for corporate IT teams—filled with cryptic threat codes and intimidating red screens. We built Kavach with a different philosophy: give every household a calm, trustworthy companion that checks suspicious links and messages in seconds and explains what to do in plain language.
             </p>
           </div>
 

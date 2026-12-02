@@ -65,7 +65,7 @@ export default function ThreatIntelHeader() {
             <ShieldCheck size={12} />
             Independently Verified Threats
           </span>
-          <span className="text-slate-400">Audited by Kawach forensic sandbox</span>
+          <span className="text-slate-400">Audited by Kavach forensic sandbox</span>
         </div>
         <span className="text-slate-300 hidden sm:inline">•</span>
         <div className="inline-flex items-center gap-2">
