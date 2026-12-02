@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react';
 import { SearchX } from 'lucide-react';
 import HelpHeroSearch from './HelpHeroSearch';
 import TopicCategoriesGrid from './TopicCategoriesGrid';
+import RiskSpectrumBlueprint from './RiskSpectrumBlueprint';
 import FaqAccordionSection from './FaqAccordionSection';
 import AssistanceBanner from './AssistanceBanner';
 import { HELP_TOPICS, HELP_FAQS } from './helpCenterData';
@@ -84,6 +85,9 @@ export default function HelpCenterPage() {
               selectedTopicId={selectedTopicId}
               onSelectTopic={setSelectedTopicId}
             />
+
+            {/* Risk Spectrum Blueprint */}
+            <RiskSpectrumBlueprint />
 
             {/* FAQ Accordion */}
             <FaqAccordionSection faqs={filteredFaqs} />
