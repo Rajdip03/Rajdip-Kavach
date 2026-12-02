@@ -36,7 +36,7 @@ export const HELP_TOPICS = [
     keywords: ['sandbox', 'headless', 'verification', 'redirect', 'ssl', 'domain', 'false positive'],
     articles: [
       {
-        title: 'What happens inside Kawach’s headless VM',
+        title: 'What happens inside Kavach’s headless VM',
         summary: 'Suspicious URLs are opened inside an ephemeral, network-isolated browser container so malware scripts or tracking pixels never touch your device.',
       },
       {
@@ -144,7 +144,7 @@ export const HELP_FAQS = [
     id: 'risk-scores',
     question: 'What do the Low, Moderate, High, and Critical risk scores mean?',
     answer:
-      'Kawach calculates a 0–100 probabilistic risk index: Low / Safe (0–30) indicates verified domain provenance and clean threat feeds; Moderate / Caution (31–65) signals unverified claims or new domains requiring independent verification; High Risk (66–89) reflects strong phishing or impersonation indicators; Critical (90–100) confirms active credential harvesting, malware droppers, or universal blacklist matches.',
+      'Kavach calculates a 0–100 probabilistic risk index: Low / Safe (0–30) indicates verified domain provenance and clean threat feeds; Moderate / Caution (31–65) signals unverified claims or new domains requiring independent verification; High Risk (66–89) reflects strong phishing or impersonation indicators; Critical (90–100) confirms active credential harvesting, malware droppers, or universal blacklist matches.',
     defaultExpanded: false,
     keywords: ['low', 'moderate', 'high', 'critical', 'risk', 'score', 'gauge', 'meaning'],
   },

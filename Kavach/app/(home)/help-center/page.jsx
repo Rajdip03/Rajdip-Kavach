@@ -1,9 +1,9 @@
 import HelpCenterPage from '@/components/help-center/HelpCenterPage';
 
 export const metadata = {
-  title: 'Help Center | Kawach Personal Defense',
+  title: 'Help Center | Kavach Personal Defense',
   description:
-    'Search plainspoken security guides, FAQs, sandbox troubleshooting, and privacy policies for Kawach.',
+    'Search plainspoken security guides, FAQs, sandbox troubleshooting, and privacy policies for Kavach.',
 };
 
 export default function Page() {

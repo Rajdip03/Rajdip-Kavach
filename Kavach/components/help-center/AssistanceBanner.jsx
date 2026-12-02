@@ -25,7 +25,7 @@ export default function AssistanceBanner() {
   const [chatMessages, setChatMessages] = useState([
     {
       sender: 'desk',
-      text: 'Hello! You are connected with the Kawach Safety Desk. Share a Scan ID or describe a suspicious message and we will guide you calmly.',
+      text: 'Hello! You are connected with the Kavach Safety Desk. Share a Scan ID or describe a suspicious message and we will guide you calmly.',
     },
   ]);
 
@@ -118,7 +118,7 @@ export default function AssistanceBanner() {
                 )}
                 <h3 className="text-base font-bold text-[#101B35]">
                   {activeModal === 'chat'
-                    ? 'Kawach Safety Desk Chat'
+                    ? 'Kavach Safety Desk Chat'
                     : 'Submit a Support Ticket'}
                 </h3>
               </div>
