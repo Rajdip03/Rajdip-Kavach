@@ -19,7 +19,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+    <header className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 print:hidden">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
