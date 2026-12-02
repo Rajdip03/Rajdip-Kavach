@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export default function CtaBanner() {
   return (
-    <section className="w-full py-16 bg-[#F8FAFC]">
+    <section id="threat-intelligence" className="w-full py-16 bg-[#F8FAFC]">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12">
         <div className="relative overflow-hidden p-12 md:py-16 md:px-16 rounded-3xl bg-[#101B35] text-white shadow-xl">
 
