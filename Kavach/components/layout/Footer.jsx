@@ -4,7 +4,7 @@ import { Shield, Info, PhoneCall } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-white border-t border-slate-200 py-12">
+    <footer className="w-full bg-white border-t border-slate-200 py-12 print:hidden">
       <div className="max-w-[1200px] mx-auto px-6 md:px-12 flex flex-col gap-10">
 
         {/* Top Grid */}

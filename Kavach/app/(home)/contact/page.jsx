@@ -1,9 +1,9 @@
 import ContactPage from '@/components/contact/ContactPage';
 
 export const metadata = {
-  title: 'Contact Us | Kawach Personal Defense',
+  title: 'Contact Us | Kavach Personal Defense',
   description:
-    'Get in touch with the Kawach Safety & Research Team for security inquiries, coordinated scam wave alerts, or community partnerships.',
+    'Get in touch with the Kavach Safety & Research Team for security inquiries, coordinated scam wave alerts, or community partnerships.',
 };
 
 export default function Page() {
