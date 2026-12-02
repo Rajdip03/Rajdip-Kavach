@@ -25,7 +25,7 @@ export default function CtaAbout() {
             {/* Badge */}
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-600 text-white text-xs font-semibold">
               <Shield className="w-4 h-4" />
-              <span>Zero Configuration Required</span>
+              <span>Instant, Anonymous Check</span>
             </div>
 
             {/* Headline */}
@@ -45,14 +45,14 @@ export default function CtaAbout() {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-white text-[#101B35] text-sm font-semibold hover:bg-slate-100 transition-colors shadow-md"
               >
                 <Search className="w-4 h-4 text-blue-600" />
-                Start Free Scan
+                Scan a link or Message
               </Link>
               <Link
                 href="/dashboard/threat-intelligence"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-[#101B35]/60 border border-white/20 text-white text-sm font-semibold hover:bg-[#101B35] transition-colors"
               >
                 <Database className="w-4 h-4" />
-                Browse Threat Database
+                Browse Safety Guides
               </Link>
             </div>
 
