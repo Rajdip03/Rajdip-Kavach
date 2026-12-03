@@ -144,7 +144,7 @@ export default function SignupForm() {
       await new Promise((resolve) => setTimeout(resolve, 900));
       setIsSuccess(true);
       setTimeout(() => {
-        router.push('/dashboard/overview');
+        router.push(`/verify-email?email=${encodeURIComponent(trimmedEmail)}`);
       }, 1200);
     } catch {
       setSubmitError(
@@ -165,13 +165,13 @@ export default function SignupForm() {
           Welcome to Kavach, {trimmedName.split(' ')[0]}
         </h2>
         <p className="text-sm text-slate-500 leading-relaxed">
-          Your personal defense perimeter is ready. Redirecting you to your dashboard now...
+          Your account is created. Sending a 6-digit verification code to <strong className="text-slate-700">{trimmedEmail}</strong>...
         </p>
         <Link
-          href="/dashboard/overview"
+          href={`/verify-email?email=${encodeURIComponent(trimmedEmail)}`}
           className="mt-2 w-full inline-flex items-center justify-center gap-2 bg-[#1D4ED8] hover:bg-[#1E40AF] text-white py-3 px-5 rounded-[10px] text-sm font-semibold transition-colors"
         >
-          <span>Go to Dashboard</span>
+          <span>Verify Email</span>
           <ArrowRight size={16} />
         </Link>
       </div>

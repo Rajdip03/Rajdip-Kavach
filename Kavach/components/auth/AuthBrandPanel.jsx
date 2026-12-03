@@ -7,6 +7,8 @@ import {
   BellRing,
   RefreshCw,
   Users,
+  MailCheck,
+  Zap,
 } from 'lucide-react';
 
 const ICON_MAP = {
@@ -15,6 +17,9 @@ const ICON_MAP = {
   bell: BellRing,
   sync: RefreshCw,
   community: Users,
+  shieldCheck: ShieldCheck,
+  mailCheck: MailCheck,
+  zap: Zap,
 };
 
 const DEFAULT_SUBHEADING =
