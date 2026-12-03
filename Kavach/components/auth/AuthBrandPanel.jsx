@@ -9,6 +9,7 @@ import {
   Users,
   MailCheck,
   Zap,
+  Clock,
 } from 'lucide-react';
 
 const ICON_MAP = {
@@ -20,6 +21,7 @@ const ICON_MAP = {
   shieldCheck: ShieldCheck,
   mailCheck: MailCheck,
   zap: Zap,
+  clock: Clock,
 };
 
 const DEFAULT_SUBHEADING =

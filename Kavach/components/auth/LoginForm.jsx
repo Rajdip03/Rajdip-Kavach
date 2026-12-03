@@ -11,7 +11,6 @@ import {
   AlertCircle,
   ArrowRight,
   ShieldCheck,
-  MailCheck,
 } from 'lucide-react';
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -64,8 +63,6 @@ export default function LoginForm() {
   const [isGoogleLoading, setIsGoogleLoading] = useState(false);
   const [authError, setAuthError] = useState('');
   const [isSuccess, setIsSuccess] = useState(false);
-  const [forgotMode, setForgotMode] = useState(false);
-  const [resetSent, setResetSent] = useState(false);
 
   const trimmedEmail = email.trim();
   const isEmailValid = EMAIL_REGEX.test(trimmedEmail);
@@ -126,20 +123,6 @@ export default function LoginForm() {
     }
   };
 
-  const handleForgotSubmit = async (e) => {
-    e.preventDefault();
-    setAuthError('');
-    setTouched((t) => ({ ...t, email: true }));
-    if (!isEmailValid) {
-      setAuthError('Enter a valid email address to receive your password reset link.');
-      return;
-    }
-    setIsSubmitting(true);
-    await new Promise((resolve) => setTimeout(resolve, 650));
-    setIsSubmitting(false);
-    setResetSent(true);
-  };
-
   if (isSuccess) {
     return (
       <div className="max-w-md w-full mx-auto py-8 flex flex-col items-center text-center gap-4">
@@ -159,99 +142,6 @@ export default function LoginForm() {
           <span>Open Dashboard</span>
           <ArrowRight size={16} />
         </Link>
-      </div>
-    );
-  }
-
-  if (forgotMode) {
-    return (
-      <div className="max-w-md w-full mx-auto flex flex-col">
-        <div>
-          <h2 className="text-2xl sm:text-[28px] font-bold text-slate-900 tracking-tight leading-tight">
-            Reset your password
-          </h2>
-          <p className="text-sm text-slate-500 mt-1.5 mb-6">
-            Enter the email associated with your Kavach account and we&apos;ll send a secure recovery link.
-          </p>
-        </div>
-
-        {authError && (
-          <div
-            role="alert"
-            className="mb-4 bg-[#FEF2F2] border border-[#FECACA] text-[#DC2626] rounded-[10px] p-3.5 flex items-start gap-2.5 text-xs font-medium"
-          >
-            <AlertCircle size={16} className="shrink-0 mt-0.5" />
-            <span>{authError}</span>
-          </div>
-        )}
-
-        {resetSent ? (
-          <div className="bg-blue-50/70 border border-blue-200 rounded-xl p-5 flex flex-col gap-3">
-            <div className="flex items-center gap-2 text-[#0051D5] font-semibold text-sm">
-              <MailCheck size={18} />
-              <span>Recovery link dispatched</span>
-            </div>
-            <p className="text-xs text-slate-600 leading-relaxed">
-              If an account exists for <strong className="text-slate-900">{trimmedEmail}</strong>, you will receive password reset instructions within a minute.
-            </p>
-            <button
-              type="button"
-              onClick={() => {
-                setForgotMode(false);
-                setResetSent(false);
-                setAuthError('');
-              }}
-              className="mt-1 self-start text-xs font-semibold text-[#2563EB] hover:underline"
-            >
-              ← Return to Log in
-            </button>
-          </div>
-        ) : (
-          <form onSubmit={handleForgotSubmit} noValidate className="flex flex-col gap-4">
-            <div className="flex flex-col gap-1.5">
-              <label
-                htmlFor="reset-email"
-                className="text-sm font-semibold text-slate-800"
-              >
-                Email Address
-              </label>
-              <input
-                id="reset-email"
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="sarah.jenkins@example.com"
-                className="w-full min-h-[44px] h-11 bg-white border border-[#E2E8F0] rounded-[10px] py-2.5 px-3.5 text-base sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#2563EB]/25 focus:border-[#2563EB] transition-all"
-              />
-            </div>
-
-            <button
-              type="submit"
-              disabled={isSubmitting}
-              className="w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold text-sm rounded-[10px] py-3 px-5 inline-flex items-center justify-center gap-2 shadow-sm transition-all disabled:opacity-60"
-            >
-              {isSubmitting ? (
-                <>
-                  <Loader2 size={16} className="animate-spin" />
-                  <span>Sending reset link...</span>
-                </>
-              ) : (
-                <span>Send recovery link</span>
-              )}
-            </button>
-
-            <button
-              type="button"
-              onClick={() => {
-                setForgotMode(false);
-                setAuthError('');
-              }}
-              className="text-xs font-semibold text-slate-500 hover:text-slate-800 text-center pt-1"
-            >
-              ← Back to Log in
-            </button>
-          </form>
-        )}
       </div>
     );
   }
@@ -390,16 +280,12 @@ export default function LoginForm() {
             </span>
           </label>
 
-          <button
-            type="button"
-            onClick={() => {
-              setForgotMode(true);
-              setAuthError('');
-            }}
+          <Link
+            href="/forgot-password"
             className="text-xs sm:text-sm font-medium text-[#2563EB] hover:underline focus:outline-none focus:ring-2 focus:ring-[#2563EB] rounded"
           >
             Forgot password?
-          </button>
+          </Link>
         </div>
 
         {/* Primary Action Button */}

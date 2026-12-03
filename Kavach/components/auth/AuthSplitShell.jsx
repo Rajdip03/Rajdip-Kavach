@@ -17,7 +17,7 @@ export default function AuthSplitShell({
   children,
 }) {
   return (
-    <div className="min-h-screen flex flex-col justify-between bg-[#F8FAFC]">
+    <div className="min-h-dvh w-full overflow-x-hidden flex flex-col justify-between bg-[#F8FAFC]">
       {/* Top Header Bar */}
       <header className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-4 sm:py-5 flex justify-between items-center">
         <Link href="/" className="inline-flex items-center gap-2 group">
