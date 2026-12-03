@@ -5,7 +5,7 @@ import React from 'react';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: 'Kavach | Stay One Step Ahead of Online Scams',
+  title: 'Kavach',
   description: 'Analyze suspicious links, messages, and websites before they put your digital safety at risk.',
 };
 
